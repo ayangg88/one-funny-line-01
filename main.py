@@ -1,16 +1,16 @@
-"""One Funny Line — a houseplant files a formal complaint.
+# SPDX-License-Identifier: MIT
+"""One funny line for the make.fun One Funny Line bounty.
 
-The joke turns on escalation: a harmless hobby (talking to plants)
-meets bureaucratic language (a filed noise complaint), and the fern —
-the quietest plant in the room — is the one doing the filing.
+Writes a single joke to /output/entry.txt: a meditation app that
+treats mindfulness like a performance review.
 """
 
-import os
-
-LINE = "I started talking to my plants to help them grow, and now the fern has filed a noise complaint."
+LINE = "I installed a meditation app; it now sends me push notifications that say 'breathe' in the tone of a disappointed manager."
 
 
 def main():
+    import os
+
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(LINE)
