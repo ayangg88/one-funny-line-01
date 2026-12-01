@@ -11,6 +11,10 @@ LINE = "I installed a meditation app; it now sends me push notifications that sa
 def main():
     import os
 
+    # Bounty gate: the entry must be a single line of 1-200 chars.
+    if not LINE or len(LINE) > 200:
+        raise ValueError(f"entry line must be 1-200 chars, got {len(LINE)}")
+
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(LINE)
